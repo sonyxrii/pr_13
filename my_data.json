@@ -1,0 +1,13 @@
+{
+    "characters": {
+        "jean": {
+            "class": "Warrior",
+            "name": "Jean",
+            "health": 119,
+            "armor": 15,
+            "attack_power": 17,
+            "description": "The righteous and rigorous Dandelion Knight, and Acting Grand Master of Mondstadt's Knights of Favonius"
+        }
+    },
+    "items": {}
+}
